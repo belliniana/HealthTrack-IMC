@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HealthTrack IMC</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="card">
+
+            <h1>HealthTrack</h1>
+
+            <p>
+                Calculadora de Índice de Massa Corporal
+            </p>
+
+            <div class="form-group">
+
+                <label>Peso (kg)</label>
+
+                <input type="number" id="peso" placeholder="Ex: 70">
+
+            </div>
+
+            <div class="form-group">
+
+                <label>Altura (m)</label>
+
+                <input type="number" id="altura" step="0.01" placeholder="Ex: 1.75">
+
+            </div>
+
+            <button id="calcularBtn">
+                Calcular IMC
+            </button>
+
+            <div id="resultado">
+
+                <h2 id="valorIMC">0</h2>
+
+                <p id="classificacao">
+                    Aguardando cálculo
+                </p>
+
+            </div>
+
+            <div class="barra-container">
+
+                <div id="barraIMC"></div>
+
+            </div>
+
+        </div>
+
+        <div class="historico">
+
+            <div class="historico-header">
+
+                <h2>Histórico</h2>
+
+                <button id="limparHistorico">
+                    Limpar
+                </button>
+
+            </div>
+
+            <ul id="listaHistorico">
+
+            </ul>
+
+        </div>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
